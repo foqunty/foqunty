@@ -16,12 +16,17 @@
 
 ---
 
-```yaml
-name: Sedat Çoban
-role: Computer Engineering Student
-now: NEXA Fellowship · FitCoach (Qwen3-4B fine-tuned for tool calling)
-focus: [LLM fine-tuning, evaluation, full-stack apps]
-learning: cybersecurity
+```console
+sedat@foqunty:~$ whoami
+Sedat Çoban
+sedat@foqunty:~$ cat role.txt
+Computer Engineering Student
+sedat@foqunty:~$ cat now.txt
+NEXA Fellowship · FitCoach (Qwen3-4B fine-tuned for tool calling)
+sedat@foqunty:~$ ls focus/
+llm-fine-tuning  evaluation  full-stack-apps
+sedat@foqunty:~$ tail -1 learning.log
+cybersecurity
 ```
 
 ---
