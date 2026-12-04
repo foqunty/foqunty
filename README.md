@@ -59,6 +59,7 @@ role: Computer Engineering Student
 <p align="center">
   <a href="https://www.linkedin.com/in/sedat-%C3%A7oban-508b74386"><img alt="Linkedin" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:sedatcoban655@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://huggingface.co/foqunty"><img alt="Hugging Face" src="https://img.shields.io/badge/HUGGING%20FACE-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white"></a>
 </p>
 
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=foqunty&style=for-the-badge&color=blue&label=PROFILE+VIEWS"></p>
