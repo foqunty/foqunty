@@ -11,6 +11,7 @@
   <a href="https://foqunty.github.io"><img alt="Portfolio website" src="https://img.shields.io/badge/%E2%97%88%20PORTFOLIO-WEBSITE-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=064a68"></a>
   <a href="https://huggingface.co/foqunty"><img alt="Hugging Face models" src="https://img.shields.io/badge/%E2%97%88%20HUGGING%20FACE-MODELS-c2410c?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=571d05"></a>
   <a href="https://mother-gnome-joke-clarke.trycloudflare.com"><img alt="Fitcoach live app" src="https://img.shields.io/badge/%E2%97%88%20FITCOACH-LIVE%20APP-7c3aed?style=for-the-badge&logo=react&logoColor=white&labelColor=371a6a"></a>
+  <a href="https://pomodoro-app-iota-gules.vercel.app"><img alt="Pomodoro live app" src="https://img.shields.io/badge/%E2%97%88%20POMODORO-LIVE%20APP-e11d48?style=for-the-badge&logo=vercel&logoColor=white&labelColor=5f0a1f"></a>
 </p>
 
 ---
@@ -29,7 +30,7 @@ role: Computer Engineering Student
 | [**FitCoach**](https://github.com/foqunty/fitkoc-finetune) | Qwen3-4B fine-tuned with LoRA into a Turkish gym and nutrition coach that calls real tools. Right tool with complete info: base 3/8 → **8/8**. [App](https://github.com/foqunty/fitkoc-app) · [Model](https://huggingface.co/foqunty/fitkoc-qwen-v4-gguf) |
 | [**Turkish summary benchmark**](https://github.com/foqunty/turkce-ozet-halusinasyon-benchmark) | Do LLMs keep numbers, dates and names when they summarize Turkish text? 10 models tested. |
 | [**ClipBoardLine**](https://github.com/foqunty/clipboardline) | Clipboard shelves and local library for macOS and Windows, with OCR search, folders and tags. |
-| [**Pomodoro**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
+| [**Pomodoro-app**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
 
 ### Tools
 
