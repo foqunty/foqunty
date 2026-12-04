@@ -19,6 +19,9 @@
 ```yaml
 name: Sedat Çoban
 role: Computer Engineering Student
+now: NEXA Fellowship · FitCoach (Qwen3-4B fine-tuned for tool calling)
+focus: [LLM fine-tuning, evaluation, full-stack apps]
+learning: cybersecurity
 ```
 
 ---
