@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://foqunty.github.io"><img alt="Portfolio website" src="https://img.shields.io/badge/%E2%97%88%20PORTFOLIO-WEBSITE-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=064a68"></a>
   <a href="https://huggingface.co/foqunty"><img alt="Hugging Face models" src="https://img.shields.io/badge/%E2%97%88%20HUGGING%20FACE-MODELS-c2410c?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=571d05"></a>
-  <a href="https://bills-gamecube-char-cluster.trycloudflare.com"><img alt="Fitcoach live app" src="https://img.shields.io/badge/%E2%97%88%20FITCOACH-LIVE%20APP-7c3aed?style=for-the-badge&logo=react&logoColor=white&labelColor=371a6a"></a>
+  <a href="https://polyester-trials-movement-ntsc.trycloudflare.com"><img alt="Fitcoach live app" src="https://img.shields.io/badge/%E2%97%88%20FITCOACH-LIVE%20APP-7c3aed?style=for-the-badge&logo=react&logoColor=white&labelColor=371a6a"></a>
   <a href="https://pomodoro-app-iota-gules.vercel.app"><img alt="Pomodoro live app" src="https://img.shields.io/badge/%E2%97%88%20POMODORO-LIVE%20APP-e11d48?style=for-the-badge&logo=vercel&logoColor=white&labelColor=5f0a1f"></a>
 </p>
 
