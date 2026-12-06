@@ -27,12 +27,16 @@ Computer Engineering Student
 
 ### Featured
 
+<!-- featured:start -->
+
 | Project | What it is |
 |---|---|
 | [**FitCoach**](https://github.com/foqunty/fitkoc-finetune) | Qwen3-4B fine-tuned with LoRA into a Turkish gym and nutrition coach that calls real tools. Right tool with complete info: base 3/8 → **8/8**. [App](https://github.com/foqunty/fitkoc-app) · [Model](https://huggingface.co/foqunty/fitkoc-qwen-v4-gguf) |
 | [**Turkish summary benchmark**](https://github.com/foqunty/turkce-ozet-halusinasyon-benchmark) | Do LLMs keep numbers, dates and names when they summarize Turkish text? 10 models tested. |
 | [**ClipBoardLine**](https://github.com/foqunty/clipboardline) | Clipboard shelves and local library for macOS and Windows, with OCR search, folders and tags. |
 | [**Pomodoro-app**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
+
+<!-- featured:end -->
 
 ### Tools
 
