@@ -35,6 +35,8 @@ Computer Engineering Student
 | [**Turkish summary benchmark**](https://github.com/foqunty/turkce-ozet-halusinasyon-benchmark) | Do LLMs keep numbers, dates and names when they summarize Turkish text? 10 models tested. |
 | [**ClipBoardLine**](https://github.com/foqunty/clipboardline) | Clipboard shelves and local library for macOS and Windows, with OCR search, folders and tags. |
 | [**Pomodoro-app**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
+| [**foqunty.github.io**](https://github.com/foqunty/foqunty.github.io) | Personal website. |
+| [**agents workflow**](https://github.com/foqunty/agents-workflow) | One sentence in: a secretary and 14 specialist agents across 14 model providers do the work; you approve anything irreversible. |
 
 <!-- featured:end -->
 
