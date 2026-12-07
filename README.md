@@ -8,10 +8,10 @@
 <h3 align="center">Computer Engineering student · learning how to build things, and how they break.</h3>
 
 <p align="center">
-  <a href="https://foqunty.github.io"><img alt="Portfolio website" src="https://img.shields.io/badge/%E2%97%88%20PORTFOLIO-WEBSITE-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=064a68"></a>
-  <a href="https://huggingface.co/foqunty"><img alt="Hugging Face models" src="https://img.shields.io/badge/%E2%97%88%20HUGGING%20FACE-MODELS-c2410c?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=571d05"></a>
-  <a href="https://polyester-trials-movement-ntsc.trycloudflare.com"><img alt="Fitcoach live app" src="https://img.shields.io/badge/%E2%97%88%20FITCOACH-LIVE%20APP-7c3aed?style=for-the-badge&logo=react&logoColor=white&labelColor=371a6a"></a>
-  <a href="https://pomodoro-app-iota-gules.vercel.app"><img alt="Pomodoro live app" src="https://img.shields.io/badge/%E2%97%88%20POMODORO-LIVE%20APP-e11d48?style=for-the-badge&logo=vercel&logoColor=white&labelColor=5f0a1f"></a>
+  <a href="https://foqunty.github.io"><img alt="Portfolio website" src="assets/badges/portfolio-website-0ea5e9.svg"></a>
+  <a href="https://huggingface.co/foqunty"><img alt="Hugging Face models" src="assets/badges/hugging-face-models-c2410c.svg"></a>
+  <a href="https://polyester-trials-movement-ntsc.trycloudflare.com"><img alt="Fitcoach live app" src="assets/badges/fitcoach-live-app-7c3aed.svg"></a>
+  <a href="https://pomodoro-app-iota-gules.vercel.app"><img alt="Pomodoro live app" src="assets/badges/pomodoro-live-app-e11d48.svg"></a>
 </p>
 
 ---
@@ -43,15 +43,15 @@ Computer Engineering Student
 ### Tools
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/Unsloth%20%2F%20PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-a16207?style=flat-square&logo=linux&logoColor=white">
+  <img alt="Python" src="assets/badges/python-3776ab.svg">
+  <img alt="C++" src="assets/badges/c-00599c.svg">
+  <img alt="C#" src="assets/badges/c-512bd4.svg">
+  <img alt="TypeScript" src="assets/badges/typescript-3178c6.svg">
+  <img alt="React" src="assets/badges/react-20232a.svg">
+  <img alt="FastAPI" src="assets/badges/fastapi-009688.svg">
+  <img alt="PyTorch" src="assets/badges/unsloth-pytorch-ee4c2c.svg">
+  <img alt="Ollama" src="assets/badges/ollama-000000.svg">
+  <img alt="Linux" src="assets/badges/linux-a16207.svg">
 </p>
 
 ### GitHub
@@ -65,9 +65,9 @@ Computer Engineering Student
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sedat-%C3%A7oban-508b74386"><img alt="Linkedin" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:sedatcoban655@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://huggingface.co/foqunty"><img alt="Hugging Face" src="https://img.shields.io/badge/HUGGING%20FACE-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/sedat-%C3%A7oban-508b74386"><img alt="Linkedin" src="assets/badges/linkedin-0a66c2.svg"></a>
+  <a href="mailto:sedatcoban655@gmail.com"><img alt="Email" src="assets/badges/email-d14836.svg"></a>
+  <a href="https://huggingface.co/foqunty"><img alt="Hugging Face" src="assets/badges/hugging-face-ff9d00.svg"></a>
 </p>
 
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=foqunty&style=for-the-badge&color=blue&label=PROFILE+VIEWS"></p>
