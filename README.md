@@ -37,6 +37,7 @@ Computer Engineering Student
 | [**Pomodoro-app**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
 | [**foqunty.github.io**](https://github.com/foqunty/foqunty.github.io) | Personal website. |
 | [**agents workflow**](https://github.com/foqunty/agents-workflow) | One sentence in: a secretary and 14 specialist agents across 14 model providers do the work; you approve anything irreversible. |
+| [**agent office**](https://github.com/foqunty/agent-office) | One sentence in: a secretary and 14 specialist agents across 14 model providers do the work; you approve anything irreversible. |
 
 <!-- featured:end -->
 
