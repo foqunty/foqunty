@@ -12,6 +12,7 @@
   <a href="https://huggingface.co/foqunty"><img alt="Hugging Face models" src="assets/badges/hugging-face-models-c2410c.svg"></a>
   <a href="https://polyester-trials-movement-ntsc.trycloudflare.com"><img alt="Fitcoach live app" src="assets/badges/fitcoach-live-app-7c3aed.svg"></a>
   <a href="https://pomodoro-app-iota-gules.vercel.app"><img alt="Pomodoro live app" src="assets/badges/pomodoro-live-app-e11d48.svg"></a>
+  <a href="https://agent-office-j9v2.onrender.com"><img alt="Agent Office live demo" src="assets/badges/agent-office-live-demo-22c55e.svg"></a>
 </p>
 
 ---
@@ -37,7 +38,7 @@ Computer Engineering Student
 | [**Pomodoro-app**](https://github.com/foqunty/Pomodoro-app) | A calm, minimal Pomodoro timer in React and TypeScript. [Live](https://pomodoro-app-iota-gules.vercel.app) |
 | [**foqunty.github.io**](https://github.com/foqunty/foqunty.github.io) | Personal website. |
 | [**agents workflow**](https://github.com/foqunty/agents-workflow) | One sentence in: a secretary and 14 specialist agents across 14 model providers do the work; you approve anything irreversible. |
-| [**agent office**](https://github.com/foqunty/agent-office) | One sentence in: a secretary and 14 specialist agents across 14 model providers do the work; you approve anything irreversible. |
+| [**agent office**](https://github.com/foqunty/agent-office) | One sentence in: a secretary splits it across 25 specialist agents on 9 model providers, and nothing irreversible happens without your approval. [Live demo](https://agent-office-j9v2.onrender.com) · [Page](https://foqunty.github.io/#/agent-office) |
 
 <!-- featured:end -->
 
